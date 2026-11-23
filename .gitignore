@@ -1,0 +1,21 @@
+﻿# JetBrains MPS
+.mps/workspace.xml
+classes_gen/
+source_gen/
+source_gen.caches/
+test_gen/
+test_gen.caches/
+
+# Resultados de pruebas
+TEST-*.xml
+junit*.properties
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

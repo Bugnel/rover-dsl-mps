@@ -10,7 +10,10 @@
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
   </facets>
-  <languageVersions />
+  <languageVersions>
+    <language slang="l:ceab5195-25ea-4f22-9b92-103b95ca8c0c:jetbrains.mps.lang.core" version="2" />
+    <language slang="l:dda3c135-78ef-4892-a39c-afdee5e12125:roverdsl.language" version="0" />
+  </languageVersions>
   <dependencyVersions>
     <module reference="5bb82d5f-b19c-4de2-992a-920903208ea5(roverdsl.sandbox)" version="0" />
   </dependencyVersions>

@@ -11,6 +11,7 @@
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
+        <property id="4628067390765956802" name="abstract" index="R5$K7" />
         <child id="1071489727083" name="linkDeclaration" index="1TKVEi" />
         <child id="1071489727084" name="propertyDeclaration" index="1TKVEl" />
       </concept>
@@ -97,6 +98,13 @@
         <property role="1K8rM7" value="Constant_6h6dhy_e2a" />
       </node>
     </node>
+    <node concept="1TJgyj" id="5OA99AiqKwO" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647387188" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="payloads" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="5OA99AiqKgU" resolve="Payload" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5OA99AiqzDr">
     <property role="EcuMT" value="6712092536647334491" />
@@ -117,9 +125,164 @@
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="5OA99AiqzD8" resolve="Location" />
     </node>
+    <node concept="1TJgyj" id="5OA99AiqKwQ" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647387190" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="activities" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="5OA99AiqKgh" resolve="Activity" />
+    </node>
     <node concept="PrWs8" id="5OA99AiqzDs" role="PzmwI">
       <ref role="PrY4T" node="5OA99AiqzCf" resolve="INamedEntity" />
     </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgh">
+    <property role="EcuMT" value="6712092536647386129" />
+    <property role="TrG5h" value="Activity" />
+    <property role="R5$K7" value="true" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="5OA99AiqKgi" role="PzmwI">
+      <ref role="PrY4T" node="5OA99AiqzCf" resolve="INamedEntity" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgr" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386139" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="energyCost" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgO" resolve="EnergyValue" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgv" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386143" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="dependencies" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="5OA99AiqKgx" resolve="Dependency" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgx">
+    <property role="EcuMT" value="6712092536647386145" />
+    <property role="TrG5h" value="Dependency" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="5OA99AiqKgy" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386146" />
+      <property role="20kJfa" value="predecessor" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgh" resolve="Activity" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKg$">
+    <property role="EcuMT" value="6712092536647386148" />
+    <property role="TrG5h" value="MoveActivity" />
+    <ref role="1TJDcQ" node="5OA99AiqKgh" resolve="Activity" />
+    <node concept="1TJgyj" id="5OA99AiqKgB" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386151" />
+      <property role="20kJfa" value="origin" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqzD8" resolve="Location" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgC" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386152" />
+      <property role="20kJfa" value="destination" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqzD8" resolve="Location" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgD" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386153" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="distance" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgQ" resolve="DistanceValue" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgE">
+    <property role="EcuMT" value="6712092536647386154" />
+    <property role="TrG5h" value="CaptureImageActivity" />
+    <ref role="1TJDcQ" node="5OA99AiqKgh" resolve="Activity" />
+    <node concept="1TJgyj" id="5OA99AiqKgG" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386156" />
+      <property role="20kJfa" value="location" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqzD8" resolve="Location" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgH" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386157" />
+      <property role="20kJfa" value="camera" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgX" resolve="Camera" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgI" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386158" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="generateData" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgS" resolve="DataValue" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgK">
+    <property role="EcuMT" value="6712092536647386160" />
+    <property role="TrG5h" value="TransmitActivity" />
+    <ref role="1TJDcQ" node="5OA99AiqKgh" resolve="Activity" />
+    <node concept="1TJgyj" id="5OA99AiqKgL" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386161" />
+      <property role="20kJfa" value="location" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqzD8" resolve="Location" />
+    </node>
+    <node concept="1TJgyj" id="5OA99AiqKgM" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647386162" />
+      <property role="20kJfa" value="radio" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqKgY" resolve="Radio" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgO">
+    <property role="EcuMT" value="6712092536647386164" />
+    <property role="TrG5h" value="EnergyValue" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="5OA99AiqKgP" role="1TKVEl">
+      <property role="IQ2nx" value="6712092536647386165" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgQ">
+    <property role="EcuMT" value="6712092536647386166" />
+    <property role="TrG5h" value="DistanceValue" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="5OA99AiqKgR" role="1TKVEl">
+      <property role="IQ2nx" value="6712092536647386167" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgS">
+    <property role="EcuMT" value="6712092536647386168" />
+    <property role="TrG5h" value="DataValue" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="5OA99AiqKgT" role="1TKVEl">
+      <property role="IQ2nx" value="6712092536647386169" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgU">
+    <property role="EcuMT" value="6712092536647386170" />
+    <property role="TrG5h" value="Payload" />
+    <property role="R5$K7" value="true" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="5OA99AiqKgV" role="PzmwI">
+      <ref role="PrY4T" node="5OA99AiqzCf" resolve="INamedEntity" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgX">
+    <property role="EcuMT" value="6712092536647386173" />
+    <property role="TrG5h" value="Camera" />
+    <ref role="1TJDcQ" node="5OA99AiqKgU" resolve="Payload" />
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqKgY">
+    <property role="EcuMT" value="6712092536647386174" />
+    <property role="TrG5h" value="Radio" />
+    <ref role="1TJDcQ" node="5OA99AiqKgU" resolve="Payload" />
   </node>
 </model>
 

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="545615d9-229c-4e67-bcb9-505e660c3ecd" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="MPSBookmarkManager">
+    <option name="myBookmarkInfos">
+      <array>
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+        <BookmarkInfo />
+      </array>
+    </option>
+  </component>
+  <component name="MessagesViewTool">
+    <option name="defaultListState">
+      <MessageListState>
+        <option name="autoscrollToSource" value="true" />
+        <option name="info" value="true" />
+        <option name="warnings" value="true" />
+      </MessageListState>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MUOZ1HMBkeXAh2xP2ve7Q9gKRg" />
+  <component name="ProjectPluginManager">
+    <option name="pluginsState">
+      <option name="jetbrains.mps.ide.actions.Ide_ProjectPlugin">
+        <value>
+          <PluginState>
+            <option name="myComponentsState">
+              <list>
+                <ComponentState>
+                  <option name="first" value="jetbrains.mps.ide.actions.BehaviorDialogsPersistentOptions_PreferencesComponent" />
+                  <params>
+                    <option name="addReturnsOnImplement" value="false" />
+                    <option name="sortAlphabetically" value="false" />
+                    <option name="removeAttributes" value="true" />
+                  </params>
+                </ComponentState>
+              </list>
+            </option>
+          </PluginState>
+        </value>
+      </option>
+    </option>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="" type="a3d0baea:RootLogicalProjectViewNode" />
+              <item name="MPS Project [ROVER-DSL] " type="2ccce88f:TopHierarchyProjectViewNode$TopProjectViewNode" />
+            </path>
+            <path>
+              <item name="" type="a3d0baea:RootLogicalProjectViewNode" />
+              <item name="MPS Project [ROVER-DSL] " type="2ccce88f:TopHierarchyProjectViewNode$TopProjectViewNode" />
+              <item name="roverdsl.language [language]" type="cd46e9f6:LanguageProjectViewNode" />
+            </path>
+          </expand>
+          <select />
+          <presentation>
+            <attributes />
+            <data isLeaf="false" text="" />
+            <item name="" type="a3d0baea:RootLogicalProjectViewNode" />
+            <presentation>
+              <attributes />
+              <data iconPath="expui/nodes/homeFolder.svg" iconPlugin="com.intellij" isLeaf="false" text="ROVER-DSL" />
+              <item name="MPS Project [ROVER-DSL] " type="2ccce88f:TopHierarchyProjectViewNode$TopProjectViewNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="expUi/nodes/solution.svg" iconPlugin="com.intellij" isLeaf="true" text="roverdsl.runtime" />
+                <item name="roverdsl.runtime [solution]" type="97b3832:SolutionProjectViewNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expUi/nodes/solution.svg" iconPlugin="com.intellij" isLeaf="true" text="roverdsl.sandbox" />
+                <item name="roverdsl.sandbox [solution]" type="97b3832:SolutionProjectViewNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expUi/nodes/language.svg" iconPlugin="com.intellij" isLeaf="false" text="roverdsl.language" />
+                <item name="roverdsl.language [language]" type="cd46e9f6:LanguageProjectViewNode" />
+                <presentation>
+                  <attributes />
+                  <data isLeaf="true" text="structure" />
+                  <item name="r:e1dbbb17-48b8-4ef2-8ea0-70bf71b3b1cf(roverdsl.language.structure) in IdeaFile[file; path: C:/Users/LENOVO/OneDrive/Escritorio/Final CC3/ROVER-DSL/languages/roverdsl.language/models/roverdsl.language.structure.mps]" type="79b3f1f3:LanguageProjectViewNode$LanguageAspectProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data isLeaf="true" text="editor" />
+                  <item name="r:2cf30549-9a8d-4c0d-9bdb-992e884363bb(roverdsl.language.editor) in IdeaFile[file; path: C:/Users/LENOVO/OneDrive/Escritorio/Final CC3/ROVER-DSL/languages/roverdsl.language/models/roverdsl.language.editor.mps]" type="79b3f1f3:LanguageProjectViewNode$LanguageAspectProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data isLeaf="true" text="constraints" />
+                  <item name="r:39e612c5-6045-440d-a9f1-d5afb34962b5(roverdsl.language.constraints) in IdeaFile[file; path: C:/Users/LENOVO/OneDrive/Escritorio/Final CC3/ROVER-DSL/languages/roverdsl.language/models/roverdsl.language.constraints.mps]" type="79b3f1f3:LanguageProjectViewNode$LanguageAspectProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data isLeaf="true" text="behavior" />
+                  <item name="r:5d0a8d86-d6fa-4c61-aa12-b407d4073dd9(roverdsl.language.behavior) in IdeaFile[file; path: C:/Users/LENOVO/OneDrive/Escritorio/Final CC3/ROVER-DSL/languages/roverdsl.language/models/roverdsl.language.behavior.mps]" type="79b3f1f3:LanguageProjectViewNode$LanguageAspectProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data isLeaf="true" text="typesystem" />
+                  <item name="r:c7813123-9dd6-4b71-a690-a2fbd28f150c(roverdsl.language.typesystem) in IdeaFile[file; path: C:/Users/LENOVO/OneDrive/Escritorio/Final CC3/ROVER-DSL/languages/roverdsl.language/models/roverdsl.language.typesystem.mps]" type="79b3f1f3:LanguageProjectViewNode$LanguageAspectProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expUi/nodes/generator.svg" iconPlugin="com.intellij" isLeaf="false" text="generator/roverdsl.language/main" />
+                  <item name="roverdsl.language/main [generator]" type="1a1cc504:GeneratorProjectViewNode" />
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="expui/nodes/moduleGroup.svg" iconPlugin="com.intellij" isLeaf="false" text="all models" />
+                  <item name="all models" type="29437f5f:LanguageProjectViewNode$LanguageAllModelsProjectViewNode" />
+                </presentation>
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="expui/nodes/moduleGroup.svg" iconPlugin="com.intellij" isLeaf="false" text="Modules Pool" />
+              <item name="'Modules Pool'" type="4e60a945:TopHierarchyProjectViewNode$ModulesPoolProjectViewNode" />
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="expui/fileTypes/scratches.svg" iconPlugin="com.intellij" isLeaf="true" text="Checkpoints and Transient Models" />
+              <item name="'Checkpoints and Transient Models'" type="62004a8a:TopHierarchyProjectViewNode$TransientsProjectViewNode" />
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+      <pane id="FileSystem" />
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="545615d9-229c-4e67-bcb9-505e660c3ecd" name="Changes" comment="" />
+      <created>1795401741562</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795401741562</updated>
+    </task>
+    <servers />
+  </component>
+</project>

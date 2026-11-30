@@ -13,7 +13,47 @@
     <use id="ad93155d-79b2-4759-b10c-55123e763903" name="jetbrains.mps.lang.messages" version="0" />
     <devkit ref="00000000-0000-4000-0000-5604ebd4f22c(jetbrains.mps.devkit.aspect.constraints)" />
   </languages>
-  <imports />
-  <registry />
+  <imports>
+    <import index="dalc" ref="r:9c6d9531-88ad-47ef-a165-0cd19c6d69ef(roverdsl.language.structure)" implicit="true" />
+  </imports>
+  <registry>
+    <language id="3f4bc5f5-c6c1-4a28-8b10-c83066ffa4a1" name="jetbrains.mps.lang.constraints">
+      <concept id="8401916545537438642" name="jetbrains.mps.lang.constraints.structure.InheritedNodeScopeFactory" flags="ng" index="1dDu$B">
+        <reference id="8401916545537438643" name="kind" index="1dDu$A" />
+      </concept>
+      <concept id="1213093968558" name="jetbrains.mps.lang.constraints.structure.ConceptConstraints" flags="ng" index="1M2fIO">
+        <reference id="1213093996982" name="concept" index="1M2myG" />
+        <child id="1213100494875" name="referent" index="1Mr941" />
+      </concept>
+      <concept id="1148687176410" name="jetbrains.mps.lang.constraints.structure.NodeReferentConstraint" flags="ng" index="1N5Pfh">
+        <reference id="1148687202698" name="applicableLink" index="1N5Vy1" />
+        <child id="1148687345559" name="searchScopeFactory" index="1N6uqs" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="1M2fIO" id="5mTkJuu5hRT">
+    <ref role="1M2myG" to="dalc:5OA99AiqKg$" resolve="MoveActivity" />
+    <node concept="1N5Pfh" id="5mTkJuu5hRV" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgB" resolve="origin" />
+      <node concept="1dDu$B" id="5mTkJuu5hTf" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqzD8" resolve="Location" />
+      </node>
+    </node>
+    <node concept="1N5Pfh" id="5mTkJuu5itw" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgC" resolve="destination" />
+      <node concept="1dDu$B" id="5mTkJuu5ivt" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqzD8" resolve="Location" />
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="5mTkJuu5ixq">
+    <ref role="1M2myG" to="dalc:5OA99AiqKgx" resolve="Dependency" />
+    <node concept="1N5Pfh" id="5mTkJuu5ixr" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgy" resolve="predecessor" />
+      <node concept="1dDu$B" id="5mTkJuu5iyI" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqKgh" resolve="Activity" />
+      </node>
+    </node>
+  </node>
 </model>
 

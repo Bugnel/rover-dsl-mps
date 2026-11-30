@@ -2,6 +2,8 @@
 <model ref="r:9c6d9531-88ad-47ef-a165-0cd19c6d69ef(roverdsl.language.structure)">
   <persistence version="9" />
   <languages>
+    <use id="d8f591ec-4d86-4af2-9f92-a9e93c803ffa" name="jetbrains.mps.lang.scopes" version="0" />
+    <use id="feec32f9-bc8f-4da8-8efd-7f3f9dd4101b" name="jetbrains.mps.lang.feedback.problem.scopes" version="0" />
     <devkit ref="78434eb8-b0e5-444b-850d-e7c4ad2da9ab(jetbrains.mps.devkit.aspect.structure)" />
   </languages>
   <imports>
@@ -105,6 +107,9 @@
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="5OA99AiqKgU" resolve="Payload" />
     </node>
+    <node concept="PrWs8" id="5OA99AiqNga" role="PzmwI">
+      <ref role="PrY4T" node="5OA99AiqzCf" resolve="INamedEntity" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5OA99AiqzDr">
     <property role="EcuMT" value="6712092536647334491" />
@@ -132,6 +137,9 @@
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="5OA99AiqKgh" resolve="Activity" />
     </node>
+    <node concept="PrWs8" id="5OA99AiuB6E" role="PzmwI">
+      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
     <node concept="PrWs8" id="5OA99AiqzDs" role="PzmwI">
       <ref role="PrY4T" node="5OA99AiqzCf" resolve="INamedEntity" />
     </node>
@@ -149,7 +157,7 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="energyCost" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="5OA99AiqKgO" resolve="EnergyValue" />
+      <ref role="20lvS9" node="5OA99AiqMFP" resolve="Quantity" />
     </node>
     <node concept="1TJgyj" id="5OA99AiqKgv" role="1TKVEi">
       <property role="IQ2ns" value="6712092536647386143" />
@@ -191,7 +199,7 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="distance" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="5OA99AiqKgQ" resolve="DistanceValue" />
+      <ref role="20lvS9" node="5OA99AiqMFP" resolve="Quantity" />
     </node>
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgE">
@@ -215,7 +223,7 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="generateData" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="5OA99AiqKgS" resolve="DataValue" />
+      <ref role="20lvS9" node="5OA99AiqMFP" resolve="Quantity" />
     </node>
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgK">
@@ -234,36 +242,28 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="5OA99AiqKgY" resolve="Radio" />
     </node>
+    <node concept="1TJgyj" id="5OA99AiqMFW" role="1TKVEi">
+      <property role="IQ2ns" value="6712092536647396092" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="dataToTransmit" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5OA99AiqMFP" resolve="Quantity" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgO">
     <property role="EcuMT" value="6712092536647386164" />
     <property role="TrG5h" value="EnergyValue" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="5OA99AiqKgP" role="1TKVEl">
-      <property role="IQ2nx" value="6712092536647386165" />
-      <property role="TrG5h" value="value" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
+    <ref role="1TJDcQ" node="5OA99AiqMFP" resolve="Quantity" />
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgQ">
     <property role="EcuMT" value="6712092536647386166" />
     <property role="TrG5h" value="DistanceValue" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="5OA99AiqKgR" role="1TKVEl">
-      <property role="IQ2nx" value="6712092536647386167" />
-      <property role="TrG5h" value="value" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
+    <ref role="1TJDcQ" node="5OA99AiqMFP" resolve="Quantity" />
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgS">
     <property role="EcuMT" value="6712092536647386168" />
     <property role="TrG5h" value="DataValue" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="5OA99AiqKgT" role="1TKVEl">
-      <property role="IQ2nx" value="6712092536647386169" />
-      <property role="TrG5h" value="value" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-    </node>
+    <ref role="1TJDcQ" node="5OA99AiqMFP" resolve="Quantity" />
   </node>
   <node concept="1TIwiD" id="5OA99AiqKgU">
     <property role="EcuMT" value="6712092536647386170" />
@@ -283,6 +283,32 @@
     <property role="EcuMT" value="6712092536647386174" />
     <property role="TrG5h" value="Radio" />
     <ref role="1TJDcQ" node="5OA99AiqKgU" resolve="Payload" />
+  </node>
+  <node concept="1TIwiD" id="5OA99AiqMFP">
+    <property role="EcuMT" value="6712092536647396085" />
+    <property role="TrG5h" value="Quantity" />
+    <property role="R5$K7" value="true" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="5OA99AiqMFR" role="1TKVEl">
+      <property role="IQ2nx" value="6712092536647396087" />
+      <property role="TrG5h" value="value" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5mTkJuu5iMn">
+    <property role="EcuMT" value="6177059587377933463" />
+    <property role="TrG5h" value="EnergyType" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="1TIwiD" id="5mTkJuu5iMo">
+    <property role="EcuMT" value="6177059587377933464" />
+    <property role="TrG5h" value="DistanceType" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="1TIwiD" id="5mTkJuu5iMp">
+    <property role="EcuMT" value="6177059587377933465" />
+    <property role="TrG5h" value="DataType" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
   </node>
 </model>
 

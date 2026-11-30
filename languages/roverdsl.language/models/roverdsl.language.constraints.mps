@@ -55,5 +55,44 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="3sZCO6cZw68">
+    <ref role="1M2myG" to="dalc:5OA99AiqKgE" resolve="CaptureImageActivity" />
+    <node concept="1N5Pfh" id="3sZCO6cZw8V" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgG" resolve="location" />
+      <node concept="1dDu$B" id="3sZCO6cZwcp" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqzD8" resolve="Location" />
+      </node>
+    </node>
+    <node concept="1N5Pfh" id="3sZCO6cZwev" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgH" resolve="camera" />
+      <node concept="1dDu$B" id="3sZCO6cZwg$" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqKgX" resolve="Camera" />
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="3sZCO6cZwhY">
+    <ref role="1M2myG" to="dalc:5OA99AiqKgK" resolve="TransmitActivity" />
+    <node concept="1N5Pfh" id="3sZCO6cZwhZ" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgL" resolve="location" />
+      <node concept="1dDu$B" id="3sZCO6cZwk5" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqzD8" resolve="Location" />
+      </node>
+    </node>
+    <node concept="1N5Pfh" id="3sZCO6cZwkM" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqKgM" resolve="radio" />
+      <node concept="1dDu$B" id="3sZCO6cZwmb" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqKgY" resolve="Radio" />
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="3sZCO6cZwn_">
+    <ref role="1M2myG" to="dalc:5OA99AiqzDa" resolve="Rover" />
+    <node concept="1N5Pfh" id="3sZCO6cZwnA" role="1Mr941">
+      <ref role="1N5Vy1" to="dalc:5OA99AiqzDl" resolve="startLocation" />
+      <node concept="1dDu$B" id="3sZCO6cZwoZ" role="1N6uqs">
+        <ref role="1dDu$A" to="dalc:5OA99AiqzD8" resolve="Location" />
+      </node>
+    </node>
+  </node>
 </model>
 

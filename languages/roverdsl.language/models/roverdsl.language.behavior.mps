@@ -312,6 +312,7 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbH" id="3sZCO6d9VWm" role="3cqZAp" />
         <node concept="3clFbF" id="3sZCO6cUtiR" role="3cqZAp">
           <node concept="37vLTI" id="3sZCO6cUu89" role="3clFbG">
             <node concept="2OqwBi" id="3sZCO6cUw2X" role="37vLTx">
@@ -429,6 +430,45 @@
               <node concept="2OwXpG" id="3sZCO6cUH1x" role="2OqNvi">
                 <ref role="2Oxat5" to="3qjk:5mTkJuu5EUN" resolve="memoryCapacityMB" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="3sZCO6dagei" role="3cqZAp">
+          <node concept="3clFbS" id="3sZCO6dagek" role="2LFqv$">
+            <node concept="3clFbF" id="3sZCO6daOz4" role="3cqZAp">
+              <node concept="2OqwBi" id="3sZCO6db9wI" role="3clFbG">
+                <node concept="2OqwBi" id="3sZCO6daUPq" role="2Oq$k0">
+                  <node concept="37vLTw" id="3sZCO6daOz2" role="2Oq$k0">
+                    <ref role="3cqZAo" node="3sZCO6cUrw6" resolve="data" />
+                  </node>
+                  <node concept="2OwXpG" id="3sZCO6db1Fx" role="2OqNvi">
+                    <ref role="2Oxat5" to="3qjk:5mTkJuu5EUS" resolve="locations" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="3sZCO6dbhRO" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                  <node concept="2OqwBi" id="3sZCO6dbv8y" role="37wK5m">
+                    <node concept="37vLTw" id="3sZCO6dbo_i" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6dagel" resolve="loc" />
+                    </node>
+                    <node concept="3TrcHB" id="3sZCO6dbA_9" role="2OqNvi">
+                      <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3cpWsn" id="3sZCO6dagel" role="1Duv9x">
+            <property role="TrG5h" value="loc" />
+            <node concept="3Tqbb2" id="3sZCO6dakVv" role="1tU5fm">
+              <ref role="ehGHo" to="dalc:5OA99AiqzD8" resolve="Location" />
+            </node>
+          </node>
+          <node concept="2OqwBi" id="3sZCO6daCyQ" role="1DdaDG">
+            <node concept="13iPFW" id="3sZCO6daz_S" role="2Oq$k0" />
+            <node concept="3Tsc0h" id="3sZCO6daIo2" role="2OqNvi">
+              <ref role="3TtcxE" to="dalc:5OA99AiqzDu" resolve="locations" />
             </node>
           </node>
         </node>
@@ -874,16 +914,16 @@
         <node concept="3clFbF" id="3sZCO6cTqvi" role="3cqZAp">
           <node concept="37vLTI" id="3sZCO6cTqvj" role="3clFbG">
             <node concept="2OqwBi" id="3sZCO6cTqAx" role="37vLTJ">
-              <node concept="37vLTw" id="3sZCO6cTqAw" role="2Oq$k0">
+              <node concept="37vLTw" id="3sZCO6d1Nrj" role="2Oq$k0">
                 <ref role="3cqZAo" node="3sZCO6cTqve" resolve="item" />
               </node>
-              <node concept="2OwXpG" id="3sZCO6cTqAy" role="2OqNvi">
+              <node concept="2OwXpG" id="3sZCO6d1QhF" role="2OqNvi">
                 <ref role="2Oxat5" to="3qjk:5mTkJuu5EHV" resolve="id" />
               </node>
             </node>
             <node concept="2OqwBi" id="3sZCO6cTAnc" role="37vLTx">
-              <node concept="13iPFW" id="3sZCO6cT_XI" role="2Oq$k0" />
-              <node concept="3TrcHB" id="3sZCO6cTAEe" role="2OqNvi">
+              <node concept="13iPFW" id="3sZCO6d1RDy" role="2Oq$k0" />
+              <node concept="3TrcHB" id="3sZCO6d1V54" role="2OqNvi">
                 <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
               </node>
             </node>
@@ -1267,6 +1307,29 @@
               </node>
               <node concept="2OwXpG" id="3sZCO6cUkTd" role="2OqNvi">
                 <ref role="2Oxat5" to="3qjk:5mTkJuu5EIr" resolve="location" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6dd0AX" role="3cqZAp">
+          <node concept="37vLTI" id="3sZCO6dd1BP" role="3clFbG">
+            <node concept="2OqwBi" id="3sZCO6dd2WU" role="37vLTx">
+              <node concept="2OqwBi" id="3sZCO6dd2jJ" role="2Oq$k0">
+                <node concept="13iPFW" id="3sZCO6dd1ZL" role="2Oq$k0" />
+                <node concept="3TrEf2" id="3sZCO6dd2I_" role="2OqNvi">
+                  <ref role="3Tt5mk" to="dalc:5OA99AiqKgM" resolve="radio" />
+                </node>
+              </node>
+              <node concept="3TrcHB" id="3sZCO6dd3rA" role="2OqNvi">
+                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="3sZCO6dd0LN" role="37vLTJ">
+              <node concept="37vLTw" id="3sZCO6dd0AV" role="2Oq$k0">
+                <ref role="3cqZAo" node="3sZCO6cUjz9" resolve="item" />
+              </node>
+              <node concept="2OwXpG" id="3sZCO6dd16x" role="2OqNvi">
+                <ref role="2Oxat5" to="3qjk:5mTkJuu5EIw" resolve="requiredPayload" />
               </node>
             </node>
           </node>

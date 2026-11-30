@@ -59,22 +59,25 @@
     </language>
   </registry>
   <node concept="3fj1V2" id="5OA99AiqK27">
-    <property role="TrG5h" value="Mission_Test" />
-    <node concept="3fji2X" id="5OA99AiqLAh" role="3fjiMJ">
+    <property role="TrG5h" value="V2_captura_transmision" />
+    <node concept="3fji2X" id="3sZCO6d5mtT" role="3fjiMJ">
       <property role="TrG5h" value="Move_01" />
       <ref role="3fji2Y" node="5OA99AiqKgg" resolve="Base" />
       <ref role="3fji2L" node="5OA99AiqL_O" resolve="Crater" />
-      <node concept="3fji2J" id="5OA99Aive4L" role="3fji2K">
-        <property role="3fjgTI" value="500" />
+      <node concept="3fji2H" id="3sZCO6d5mxY" role="3fji22">
+        <property role="3fjgTI" value="15" />
       </node>
-      <node concept="3fji2H" id="5OA99Aive4O" role="3fji22">
-        <property role="3fjgTI" value="10" />
+      <node concept="3fji2J" id="3sZCO6d8KIX" role="3fji2K">
+        <property role="3fjgTI" value="100" />
       </node>
     </node>
     <node concept="3fji2N" id="5OA99AiqM92" role="3fjiMJ">
       <property role="TrG5h" value="captura_01" />
       <ref role="3fji2P" node="5OA99AiqL_O" resolve="Crater" />
       <ref role="3fji2O" node="5OA99AiqL_T" resolve="camera_01" />
+      <node concept="3fji2S" id="3sZCO6defAy" role="3fji26">
+        <ref role="3fji2V" node="3sZCO6d5mtT" resolve="Move_01" />
+      </node>
       <node concept="3fji2x" id="5OA99Aive4R" role="3fji2R">
         <property role="3fjgTI" value="500" />
       </node>
@@ -85,25 +88,29 @@
     <node concept="3fji2X" id="5mTkJuu55Vv" role="3fjiMJ">
       <property role="TrG5h" value="Move_02" />
       <ref role="3fji2Y" node="5OA99AiqL_O" resolve="Crater" />
-      <ref role="3fji2L" node="5OA99AiqL_P" resolve="Antenna " />
+      <ref role="3fji2L" node="5OA99AiqL_P" resolve="Antenna" />
       <node concept="3fji2J" id="5mTkJuu55VC" role="3fji2K">
         <property role="3fjgTI" value="300" />
       </node>
       <node concept="3fji2H" id="5mTkJuu55VE" role="3fji22">
         <property role="3fjgTI" value="15" />
       </node>
-      <node concept="3fji2S" id="5mTkJuu55VS" role="3fji26">
-        <ref role="3fji2V" node="5OA99AiqLAh" resolve="Move_01" />
+      <node concept="3fji2S" id="3sZCO6d9QcF" role="3fji26">
+        <ref role="3fji2V" node="3sZCO6d5mtT" resolve="Move_01" />
       </node>
     </node>
-    <node concept="3fji2D" id="5mTkJuu5hEL" role="3fjiMJ">
-      <ref role="3fji2C" node="5OA99AiqL_P" resolve="Antenna " />
+    <node concept="3fji2D" id="3sZCO6d4QRl" role="3fjiMJ">
+      <property role="TrG5h" value="Transmit_01" />
+      <ref role="3fji2C" node="5OA99AiqL_P" resolve="Antenna" />
       <ref role="3fji2F" node="5OA99AiqL_W" resolve="radio_01" />
-      <node concept="3fji2x" id="5mTkJuu5hEU" role="3fjgT_">
+      <node concept="3fji2x" id="3sZCO6d4QTA" role="3fjgT_">
         <property role="3fjgTI" value="100" />
       </node>
-      <node concept="3fji2H" id="5mTkJuu5hEW" role="3fji22">
-        <property role="3fjgTI" value="4" />
+      <node concept="3fji2H" id="3sZCO6d4QTo" role="3fji22">
+        <property role="3fjgTI" value="15" />
+      </node>
+      <node concept="3fji2S" id="3sZCO6defBb" role="3fji26">
+        <ref role="3fji2V" node="5mTkJuu55Vv" resolve="Move_02" />
       </node>
     </node>
     <node concept="3fj1Vj" id="5OA99AiqK28" role="3fj1V4">
@@ -127,7 +134,7 @@
       <property role="TrG5h" value="Crater" />
     </node>
     <node concept="3fj1Vh" id="5OA99AiqL_P" role="3fj1V7">
-      <property role="TrG5h" value="Antenna " />
+      <property role="TrG5h" value="Antenna" />
     </node>
   </node>
   <node concept="3fj1V2" id="5OA99AiuKVh">
@@ -145,6 +152,20 @@
     </node>
     <node concept="3fj1Vh" id="5OA99AiuKVk" role="3fj1V7">
       <property role="TrG5h" value="External_Base" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloyV" role="3fj1V7">
+      <property role="TrG5h" value="External_Crater" />
+    </node>
+    <node concept="3fji2X" id="3sZCO6dlovs" role="3fjiMJ">
+      <property role="TrG5h" value="Move_01" />
+      <ref role="3fji2Y" node="5OA99AiuKVk" resolve="External_Base" />
+      <ref role="3fji2L" node="3sZCO6dloyV" resolve="External_Crater" />
+      <node concept="3fji2J" id="3sZCO6dlow3" role="3fji2K">
+        <property role="3fjgTI" value="100" />
+      </node>
+      <node concept="3fji2H" id="3sZCO6dloxd" role="3fji22">
+        <property role="3fjgTI" value="15" />
+      </node>
     </node>
   </node>
 </model>

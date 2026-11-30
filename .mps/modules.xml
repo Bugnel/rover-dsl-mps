@@ -5,6 +5,7 @@
       <modulePath path="$PROJECT_DIR$/languages/roverdsl.language/roverdsl.language.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/roverdsl.runtime/roverdsl.runtime.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/roverdsl.sandbox/roverdsl.sandbox.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/roverdsl.tests/roverdsl.tests.msd" folder="" />
     </projectModules>
   </component>
 </project>

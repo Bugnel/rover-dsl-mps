@@ -153,6 +153,11 @@
         <child id="8276990574886367510" name="catchClause" index="1zxBo5" />
         <child id="8276990574886367508" name="body" index="1zxBo7" />
       </concept>
+      <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
+        <child id="1163668914799" name="condition" index="3K4Cdx" />
+        <child id="1163668922816" name="ifTrue" index="3K4E3e" />
+        <child id="1163668934364" name="ifFalse" index="3K4GZi" />
+      </concept>
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
@@ -3310,6 +3315,766 @@
     </node>
     <node concept="2tJIrI" id="5mTkJuu5EUb" role="jymVt" />
     <node concept="3Tm1VV" id="5mTkJuu5EHp" role="1B3o_S" />
+  </node>
+  <node concept="312cEu" id="3sZCO6defBo">
+    <property role="TrG5h" value="PythonEmitter" />
+    <node concept="2YIFZL" id="3sZCO6defCv" role="jymVt">
+      <property role="TrG5h" value="emit" />
+      <node concept="37vLTG" id="3sZCO6defCw" role="3clF46">
+        <property role="TrG5h" value="mission" />
+        <node concept="3uibUv" id="3sZCO6defCx" role="1tU5fm">
+          <ref role="3uigEE" node="5mTkJuu5EHo" resolve="MissionData" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="3sZCO6defCy" role="3clF46">
+        <property role="TrG5h" value="result" />
+        <node concept="3uibUv" id="3sZCO6defCz" role="1tU5fm">
+          <ref role="3uigEE" node="5mTkJuu5EGs" resolve="AnalysisResult" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="3sZCO6defC$" role="3clF47">
+        <node concept="3cpWs8" id="3sZCO6defCA" role="3cqZAp">
+          <node concept="3cpWsn" id="3sZCO6defC_" role="3cpWs9">
+            <property role="TrG5h" value="byId" />
+            <node concept="3uibUv" id="3sZCO6defCB" role="1tU5fm">
+              <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
+              <node concept="3uibUv" id="3sZCO6defCC" role="11_B2D">
+                <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+              </node>
+              <node concept="3uibUv" id="3sZCO6defCD" role="11_B2D">
+                <ref role="3uigEE" node="5mTkJuu5EH4" resolve="ActivityData" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="3sZCO6degnY" role="33vP2m">
+              <node concept="1pGfFk" id="3sZCO6dego2" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="33ny:~HashMap.&lt;init&gt;()" resolve="HashMap" />
+                <node concept="3uibUv" id="3sZCO6dego3" role="1pMfVU">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="3uibUv" id="3sZCO6dego4" role="1pMfVU">
+                  <ref role="3uigEE" node="5mTkJuu5EH4" resolve="ActivityData" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="3sZCO6defCH" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6degnA" role="1DdaDG">
+            <node concept="37vLTw" id="3sZCO6degn_" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCw" resolve="mission" />
+            </node>
+            <node concept="2OwXpG" id="3sZCO6degnB" role="2OqNvi">
+              <ref role="2Oxat5" node="5mTkJuu5EV6" resolve="activities" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="3sZCO6defCO" role="1Duv9x">
+            <property role="TrG5h" value="a" />
+            <node concept="3uibUv" id="3sZCO6defCQ" role="1tU5fm">
+              <ref role="3uigEE" node="5mTkJuu5EH4" resolve="ActivityData" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="3sZCO6defCJ" role="2LFqv$">
+            <node concept="3clFbF" id="3sZCO6defCK" role="3cqZAp">
+              <node concept="2OqwBi" id="3sZCO6de_vO" role="3clFbG">
+                <node concept="37vLTw" id="3sZCO6degrU" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3sZCO6defC_" resolve="byId" />
+                </node>
+                <node concept="liA8E" id="3sZCO6de_vP" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~Map.put(java.lang.Object,java.lang.Object)" resolve="put" />
+                  <node concept="2OqwBi" id="3sZCO6de_vQ" role="37wK5m">
+                    <node concept="37vLTw" id="3sZCO6de_vR" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defCO" resolve="a" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6de_vS" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EHV" resolve="id" />
+                    </node>
+                  </node>
+                  <node concept="37vLTw" id="3sZCO6de_vT" role="37wK5m">
+                    <ref role="3cqZAo" node="3sZCO6defCO" resolve="a" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="3sZCO6defCT" role="3cqZAp">
+          <node concept="3cpWsn" id="3sZCO6defCS" role="3cpWs9">
+            <property role="TrG5h" value="py" />
+            <node concept="3uibUv" id="3sZCO6defCU" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~StringBuilder" resolve="StringBuilder" />
+            </node>
+            <node concept="2ShNRf" id="3sZCO6degvp" role="33vP2m">
+              <node concept="1pGfFk" id="3sZCO6degvu" role="2ShVmc">
+                <ref role="37wK5l" to="wyt6:~StringBuilder.&lt;init&gt;()" resolve="StringBuilder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defCW" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deRJ6" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degrk" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deRJ7" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deRJ8" role="37wK5m">
+                <property role="Xl_RC" value="# Generado por ROVER-DSL\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defCZ" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6detam" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degmv" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6detan" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="3cpWs3" id="3sZCO6detao" role="37wK5m">
+                <node concept="3cpWs3" id="3sZCO6detap" role="3uHU7B">
+                  <node concept="Xl_RD" id="3sZCO6detaq" role="3uHU7B">
+                    <property role="Xl_RC" value="battery_wh = " />
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6df1xj" role="3uHU7w">
+                    <node concept="37vLTw" id="3sZCO6df1xi" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defCw" resolve="mission" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6df1xk" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EU$" resolve="batteryInitialWh" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="3sZCO6detas" role="3uHU7w">
+                  <property role="Xl_RC" value="\n" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defD6" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6des0p" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degqa" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6des0q" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="3cpWs3" id="3sZCO6des0r" role="37wK5m">
+                <node concept="3cpWs3" id="3sZCO6des0s" role="3uHU7B">
+                  <node concept="Xl_RD" id="3sZCO6des0t" role="3uHU7B">
+                    <property role="Xl_RC" value="memory_mb = " />
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6des0u" role="3uHU7w">
+                    <node concept="37vLTw" id="3sZCO6des0v" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defCw" resolve="mission" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6des0w" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EUI" resolve="memoryInitialMB" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="3sZCO6des0x" role="3uHU7w">
+                  <property role="Xl_RC" value="\n" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defDd" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deHs2" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degtJ" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deHs3" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="3cpWs3" id="3sZCO6deHs4" role="37wK5m">
+                <node concept="3cpWs3" id="3sZCO6deHs5" role="3uHU7B">
+                  <node concept="Xl_RD" id="3sZCO6deHs6" role="3uHU7B">
+                    <property role="Xl_RC" value="memory_capacity_mb = " />
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6deHs7" role="3uHU7w">
+                    <node concept="37vLTw" id="3sZCO6deHs8" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defCw" resolve="mission" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6deHs9" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EUN" resolve="memoryCapacityMB" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="3sZCO6deHsa" role="3uHU7w">
+                  <property role="Xl_RC" value="\n" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defDk" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6dexQ_" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degth" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6dexQA" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="3cpWs3" id="3sZCO6dexQB" role="37wK5m">
+                <node concept="3cpWs3" id="3sZCO6dexQC" role="3uHU7B">
+                  <node concept="Xl_RD" id="3sZCO6dexQD" role="3uHU7B">
+                    <property role="Xl_RC" value="location = '" />
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6dexQE" role="3uHU7w">
+                    <node concept="37vLTw" id="3sZCO6dexQF" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defCw" resolve="mission" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6dexQG" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EUv" resolve="startLocation" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="3sZCO6dexQH" role="3uHU7w">
+                  <property role="Xl_RC" value="'\n\n" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defDr" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6dePaR" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degvd" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6dePaS" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6dePaT" role="37wK5m">
+                <property role="Xl_RC" value="SEQUENCE = [\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1DcWWT" id="3sZCO6defDu" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6degu4" role="1DdaDG">
+            <node concept="37vLTw" id="3sZCO6degu3" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCy" resolve="result" />
+            </node>
+            <node concept="2OwXpG" id="3sZCO6degu5" role="2OqNvi">
+              <ref role="2Oxat5" node="5mTkJuu5Fur" resolve="executionOrder" />
+            </node>
+          </node>
+          <node concept="3cpWsn" id="3sZCO6defEh" role="1Duv9x">
+            <property role="TrG5h" value="id" />
+            <node concept="3uibUv" id="3sZCO6defEj" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="3sZCO6defDw" role="2LFqv$">
+            <node concept="3cpWs8" id="3sZCO6defDy" role="3cqZAp">
+              <node concept="3cpWsn" id="3sZCO6defDx" role="3cpWs9">
+                <property role="TrG5h" value="a" />
+                <node concept="3uibUv" id="3sZCO6defDz" role="1tU5fm">
+                  <ref role="3uigEE" node="5mTkJuu5EH4" resolve="ActivityData" />
+                </node>
+                <node concept="2OqwBi" id="3sZCO6denpK" role="33vP2m">
+                  <node concept="37vLTw" id="3sZCO6degmQ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="3sZCO6defC_" resolve="byId" />
+                  </node>
+                  <node concept="liA8E" id="3sZCO6denpL" role="2OqNvi">
+                    <ref role="37wK5l" to="33ny:~Map.get(java.lang.Object)" resolve="get" />
+                    <node concept="37vLTw" id="3sZCO6denpM" role="37wK5m">
+                      <ref role="3cqZAo" node="3sZCO6defEh" resolve="id" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="3sZCO6defDB" role="3cqZAp">
+              <node concept="3cpWsn" id="3sZCO6defDA" role="3cpWs9">
+                <property role="TrG5h" value="where" />
+                <node concept="3uibUv" id="3sZCO6defDC" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="3K4zz7" id="3sZCO6defDH" role="33vP2m">
+                  <node concept="2OqwBi" id="3sZCO6dembs" role="3K4Cdx">
+                    <node concept="2OqwBi" id="3sZCO6degvF" role="2Oq$k0">
+                      <node concept="37vLTw" id="3sZCO6degvE" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                      </node>
+                      <node concept="2OwXpG" id="3sZCO6degvG" role="2OqNvi">
+                        <ref role="2Oxat5" node="5mTkJuu5EI0" resolve="type" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="3sZCO6dembt" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="Xl_RD" id="3sZCO6dembu" role="37wK5m">
+                        <property role="Xl_RC" value="MOVE" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6degqM" role="3K4E3e">
+                    <node concept="37vLTw" id="3sZCO6degqL" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6degqN" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EIh" resolve="origin" />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6degoI" role="3K4GZi">
+                    <node concept="37vLTw" id="3sZCO6degoH" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6degoJ" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EIr" resolve="location" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs8" id="3sZCO6defDJ" role="3cqZAp">
+              <node concept="3cpWsn" id="3sZCO6defDI" role="3cpWs9">
+                <property role="TrG5h" value="dest" />
+                <node concept="3uibUv" id="3sZCO6defDK" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="3K4zz7" id="3sZCO6defDP" role="33vP2m">
+                  <node concept="2OqwBi" id="3sZCO6deLgC" role="3K4Cdx">
+                    <node concept="2OqwBi" id="3sZCO6degnb" role="2Oq$k0">
+                      <node concept="37vLTw" id="3sZCO6degna" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                      </node>
+                      <node concept="2OwXpG" id="3sZCO6degnc" role="2OqNvi">
+                        <ref role="2Oxat5" node="5mTkJuu5EI0" resolve="type" />
+                      </node>
+                    </node>
+                    <node concept="liA8E" id="3sZCO6deLgD" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                      <node concept="Xl_RD" id="3sZCO6deLgE" role="37wK5m">
+                        <property role="Xl_RC" value="MOVE" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="3sZCO6deguK" role="3K4E3e">
+                    <node concept="37vLTw" id="3sZCO6deguJ" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                    </node>
+                    <node concept="2OwXpG" id="3sZCO6deguL" role="2OqNvi">
+                      <ref role="2Oxat5" node="5mTkJuu5EIm" resolve="destination" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="3sZCO6defDO" role="3K4GZi">
+                    <property role="Xl_RC" value="" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="3sZCO6defDQ" role="3cqZAp">
+              <node concept="2OqwBi" id="3sZCO6dekUa" role="3clFbG">
+                <node concept="37vLTw" id="3sZCO6degsg" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+                </node>
+                <node concept="liA8E" id="3sZCO6dekUb" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+                  <node concept="3cpWs3" id="3sZCO6dekUc" role="37wK5m">
+                    <node concept="3cpWs3" id="3sZCO6dekUd" role="3uHU7B">
+                      <node concept="3cpWs3" id="3sZCO6dekUe" role="3uHU7B">
+                        <node concept="3cpWs3" id="3sZCO6dekUf" role="3uHU7B">
+                          <node concept="3cpWs3" id="3sZCO6dekUg" role="3uHU7B">
+                            <node concept="3cpWs3" id="3sZCO6dekUh" role="3uHU7B">
+                              <node concept="3cpWs3" id="3sZCO6dekUi" role="3uHU7B">
+                                <node concept="3cpWs3" id="3sZCO6dekUj" role="3uHU7B">
+                                  <node concept="3cpWs3" id="3sZCO6dekUk" role="3uHU7B">
+                                    <node concept="3cpWs3" id="3sZCO6dekUl" role="3uHU7B">
+                                      <node concept="3cpWs3" id="3sZCO6dekUm" role="3uHU7B">
+                                        <node concept="3cpWs3" id="3sZCO6dekUn" role="3uHU7B">
+                                          <node concept="Xl_RD" id="3sZCO6dekUo" role="3uHU7B">
+                                            <property role="Xl_RC" value="    ('" />
+                                          </node>
+                                          <node concept="2OqwBi" id="3sZCO6dekUp" role="3uHU7w">
+                                            <node concept="37vLTw" id="3sZCO6dekUq" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                                            </node>
+                                            <node concept="2OwXpG" id="3sZCO6dekUr" role="2OqNvi">
+                                              <ref role="2Oxat5" node="5mTkJuu5EHV" resolve="id" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node concept="Xl_RD" id="3sZCO6dekUs" role="3uHU7w">
+                                          <property role="Xl_RC" value="', '" />
+                                        </node>
+                                      </node>
+                                      <node concept="2OqwBi" id="3sZCO6dekUt" role="3uHU7w">
+                                        <node concept="37vLTw" id="3sZCO6dekUu" role="2Oq$k0">
+                                          <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                                        </node>
+                                        <node concept="2OwXpG" id="3sZCO6dekUv" role="2OqNvi">
+                                          <ref role="2Oxat5" node="5mTkJuu5EI0" resolve="type" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node concept="Xl_RD" id="3sZCO6dekUw" role="3uHU7w">
+                                      <property role="Xl_RC" value="', '" />
+                                    </node>
+                                  </node>
+                                  <node concept="37vLTw" id="3sZCO6dekUx" role="3uHU7w">
+                                    <ref role="3cqZAo" node="3sZCO6defDA" resolve="where" />
+                                  </node>
+                                </node>
+                                <node concept="Xl_RD" id="3sZCO6dekUy" role="3uHU7w">
+                                  <property role="Xl_RC" value="', '" />
+                                </node>
+                              </node>
+                              <node concept="37vLTw" id="3sZCO6dekUz" role="3uHU7w">
+                                <ref role="3cqZAo" node="3sZCO6defDI" resolve="dest" />
+                              </node>
+                            </node>
+                            <node concept="Xl_RD" id="3sZCO6dekU$" role="3uHU7w">
+                              <property role="Xl_RC" value="', " />
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="3sZCO6dekU_" role="3uHU7w">
+                            <node concept="37vLTw" id="3sZCO6dekUA" role="2Oq$k0">
+                              <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                            </node>
+                            <node concept="2OwXpG" id="3sZCO6dekUB" role="2OqNvi">
+                              <ref role="2Oxat5" node="5mTkJuu5EI5" resolve="energyCost" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="3sZCO6dekUC" role="3uHU7w">
+                          <property role="Xl_RC" value=", " />
+                        </node>
+                      </node>
+                      <node concept="2OqwBi" id="3sZCO6df1xx" role="3uHU7w">
+                        <node concept="37vLTw" id="3sZCO6df1xw" role="2Oq$k0">
+                          <ref role="3cqZAo" node="3sZCO6defDx" resolve="a" />
+                        </node>
+                        <node concept="2OwXpG" id="3sZCO6df1xy" role="2OqNvi">
+                          <ref role="2Oxat5" node="5mTkJuu5EIE" resolve="dataAmount" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="Xl_RD" id="3sZCO6dekUE" role="3uHU7w">
+                      <property role="Xl_RC" value="),\n" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEl" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6dewF2" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degv8" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6dewF3" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6dewF4" role="37wK5m">
+                <property role="Xl_RC" value="]\n\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEo" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deNPY" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degrf" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deNPZ" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deNQ0" role="37wK5m">
+                <property role="Xl_RC" value="def run():\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEr" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deJZY" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degpo" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deJZZ" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deK00" role="37wK5m">
+                <property role="Xl_RC" value="    global battery_wh, memory_mb, location\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEu" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6dejRz" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degmL" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6dejR$" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6dejR_" role="37wK5m">
+                <property role="Xl_RC" value="    print(f'Estado inicial -&gt; Ubicacion: {location}, Bateria: {battery_wh} Wh, Memoria: {memory_mb} MB')\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEx" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deo_z" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degq5" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deo_$" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deo__" role="37wK5m">
+                <property role="Xl_RC" value="    for act_id, act_type, where, dest, energy, data in SEQUENCE:\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defE$" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deQsM" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degqG" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deQsN" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deQsO" role="37wK5m">
+                <property role="Xl_RC" value="        if location != where:\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEB" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deBcL" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6deglI" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deBcM" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deBcN" role="37wK5m">
+                <property role="Xl_RC" value="            raise RuntimeError(f'Error en {act_id}: rover en {location}, se esperaba en {where}')\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEE" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deukV" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degm7" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deukW" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deukX" role="37wK5m">
+                <property role="Xl_RC" value="        if battery_wh &lt; energy:\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEH" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deUko" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degpt" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deUkp" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deUkq" role="37wK5m">
+                <property role="Xl_RC" value="            raise RuntimeError(f'Error en {act_id}: bateria insuficiente ({battery_wh} &lt; {energy})')\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEK" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deWV2" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degsb" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deWV3" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deWV4" role="37wK5m">
+                <property role="Xl_RC" value="        battery_wh -= energy\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEN" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6devvM" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6deglD" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6devvN" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6devvO" role="37wK5m">
+                <property role="Xl_RC" value="        if act_type == 'MOVE':\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEQ" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deGcz" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degnw" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deGc$" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deGc_" role="37wK5m">
+                <property role="Xl_RC" value="            location = dest\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defET" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deDDi" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degra" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deDDj" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deDDk" role="37wK5m">
+                <property role="Xl_RC" value="        elif act_type == 'CAPTURE':\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEW" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deCqS" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degry" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deCqT" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deCqU" role="37wK5m">
+                <property role="Xl_RC" value="            if memory_mb + data &gt; memory_capacity_mb:\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defEZ" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deT1$" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degmq" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deT1_" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deT1A" role="37wK5m">
+                <property role="Xl_RC" value="                raise RuntimeError(f'Error en {act_id}: memoria excedida')\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defF2" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6dez31" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degn5" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6dez32" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6dez33" role="37wK5m">
+                <property role="Xl_RC" value="            memory_mb += data\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defF5" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deM$J" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degqB" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deM$K" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deM$L" role="37wK5m">
+                <property role="Xl_RC" value="        elif act_type == 'TRANSMIT':\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defF8" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6de$fH" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degtE" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6de$fI" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6de$fJ" role="37wK5m">
+                <property role="Xl_RC" value="            if memory_mb &lt; data:\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defFb" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deVBy" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degm2" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deVBz" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deVB$" role="37wK5m">
+                <property role="Xl_RC" value="                raise RuntimeError(f'Error en {act_id}: datos insuficientes para transmitir')\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defFe" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deES2" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degop" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deES3" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deES4" role="37wK5m">
+                <property role="Xl_RC" value="            memory_mb -= data\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defFh" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deYeI" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degrB" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deYeJ" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deYeK" role="37wK5m">
+                <property role="Xl_RC" value="        print(f'[{act_id}] {act_type} -&gt; Ubicacion: {location}, Bateria: {battery_wh} Wh, Memoria: {memory_mb} MB')\n\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defFk" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deqRh" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degt_" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deqRi" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6deqRj" role="37wK5m">
+                <property role="Xl_RC" value="if __name__ == '__main__':\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3sZCO6defFn" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6depIf" role="3clFbG">
+            <node concept="37vLTw" id="3sZCO6degnr" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6depIg" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
+              <node concept="Xl_RD" id="3sZCO6depIh" role="37wK5m">
+                <property role="Xl_RC" value="    run()\n" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="3sZCO6defFq" role="3cqZAp">
+          <node concept="2OqwBi" id="3sZCO6deIGp" role="3cqZAk">
+            <node concept="37vLTw" id="3sZCO6degnW" role="2Oq$k0">
+              <ref role="3cqZAo" node="3sZCO6defCS" resolve="py" />
+            </node>
+            <node concept="liA8E" id="3sZCO6deIGq" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="3sZCO6defFs" role="1B3o_S" />
+      <node concept="3uibUv" id="3sZCO6defFt" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="3sZCO6defCg" role="jymVt" />
+    <node concept="3Tm1VV" id="3sZCO6defBp" role="1B3o_S" />
   </node>
 </model>
 

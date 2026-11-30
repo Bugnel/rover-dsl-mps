@@ -178,6 +178,12 @@
     <ref role="1XX52x" to="dalc:5OA99AiqKgK" resolve="TransmitActivity" />
     <node concept="3EZMnI" id="5OA99Air1bP" role="2wV5jI">
       <node concept="2iRfu4" id="5OA99Air1bS" role="2iSdaV" />
+      <node concept="3F0ifn" id="3sZCO6d3kT2" role="3EZMnx">
+        <property role="3F0ifm" value="Transmit" />
+      </node>
+      <node concept="3F0ifn" id="3sZCO6d3kT5" role="3EZMnx">
+        <property role="3F0ifm" value="Location" />
+      </node>
       <node concept="1iCGBv" id="5OA99Air1c1" role="3EZMnx">
         <ref role="1NtTu8" to="dalc:5OA99AiqKgL" resolve="location" />
         <node concept="1sVBvm" id="5OA99Air1c3" role="1sWHZn">
@@ -196,11 +202,14 @@
           </node>
         </node>
       </node>
+      <node concept="3F0ifn" id="3sZCO6d3kTa" role="3EZMnx">
+        <property role="3F0ifm" value="dataToTransmit" />
+      </node>
       <node concept="3F1sOY" id="5OA99Air1ct" role="3EZMnx">
         <ref role="1NtTu8" to="dalc:5OA99AiqMFW" resolve="dataToTransmit" />
       </node>
-      <node concept="3F1sOY" id="5mTkJuu55Wn" role="3EZMnx">
-        <ref role="1NtTu8" to="dalc:5OA99AiqKgr" resolve="energyCost" />
+      <node concept="PMmxH" id="3sZCO6d3kSY" role="3EZMnx">
+        <ref role="PMmxG" node="5OA99Air19w" resolve="ActivityCommon" />
       </node>
     </node>
   </node>

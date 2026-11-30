@@ -310,5 +310,19 @@
     <property role="TrG5h" value="DataType" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
   </node>
+  <node concept="1TIwiD" id="3sZCO6df79G">
+    <property role="EcuMT" value="3981080097556558444" />
+    <property role="TrG5h" value="PythonFile" />
+    <property role="19KtqR" value="true" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="3sZCO6df79I" role="1TKVEl">
+      <property role="IQ2nx" value="3981080097556558446" />
+      <property role="TrG5h" value="content" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="PrWs8" id="3sZCO6df79H" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
 </model>
 

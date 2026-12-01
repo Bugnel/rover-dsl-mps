@@ -29,6 +29,7 @@
         <child id="6712092536647386143" name="dependencies" index="3fji26" />
       </concept>
       <concept id="6712092536647386168" name="roverdsl.language.structure.DataValue" flags="ng" index="3fji2x" />
+      <concept id="6712092536647386170" name="roverdsl.language.structure.Payload" flags="ng" index="3fji2z" />
       <concept id="6712092536647386173" name="roverdsl.language.structure.Camera" flags="ng" index="3fji2$" />
       <concept id="6712092536647386174" name="roverdsl.language.structure.Radio" flags="ng" index="3fji2B" />
       <concept id="6712092536647386160" name="roverdsl.language.structure.TransmitActivity" flags="ng" index="3fji2D">
@@ -138,16 +139,19 @@
     </node>
   </node>
   <node concept="3fj1V2" id="5OA99AiuKVh">
-    <property role="TrG5h" value="Mission_external" />
+    <property role="TrG5h" value="V3_Mission_external" />
     <node concept="3fj1Vj" id="5OA99AiuKVi" role="3fj1V4">
       <property role="TrG5h" value="Rover_External" />
       <property role="3fj1Vi" value="100" />
-      <property role="3fj1Vk" value="150" />
+      <property role="3fj1Vk" value="100" />
       <property role="3fj1Vm" value="0" />
-      <property role="3fj1Vb" value="500" />
+      <property role="3fj1Vb" value="50" />
       <ref role="3fj1Vc" node="5OA99AiuKVk" resolve="External_Base" />
       <node concept="3fji2$" id="5mTkJuu5hEY" role="3fjiMH">
         <property role="TrG5h" value="cam" />
+      </node>
+      <node concept="3fji2B" id="3sZCO6dloHb" role="3fjiMH">
+        <property role="TrG5h" value="rad" />
       </node>
     </node>
     <node concept="3fj1Vh" id="5OA99AiuKVk" role="3fj1V7">
@@ -156,16 +160,131 @@
     <node concept="3fj1Vh" id="3sZCO6dloyV" role="3fj1V7">
       <property role="TrG5h" value="External_Crater" />
     </node>
-    <node concept="3fji2X" id="3sZCO6dlovs" role="3fjiMJ">
-      <property role="TrG5h" value="Move_01" />
-      <ref role="3fji2Y" node="5OA99AiuKVk" resolve="External_Base" />
-      <ref role="3fji2L" node="3sZCO6dloyV" resolve="External_Crater" />
-      <node concept="3fji2J" id="3sZCO6dlow3" role="3fji2K">
-        <property role="3fjgTI" value="100" />
+    <node concept="3fji2D" id="3sZCO6dloGJ" role="3fjiMJ">
+      <property role="TrG5h" value="t1" />
+      <ref role="3fji2C" node="3sZCO6dloyV" resolve="External_Crater" />
+      <ref role="3fji2F" node="3sZCO6dloHb" resolve="rad" />
+      <node concept="3fji2x" id="3sZCO6dloHL" role="3fjgT_">
+        <property role="3fjgTI" value="30" />
       </node>
-      <node concept="3fji2H" id="3sZCO6dloxd" role="3fji22">
+      <node concept="3fji2H" id="3sZCO6dloIb" role="3fji22">
         <property role="3fjgTI" value="15" />
       </node>
+      <node concept="3fji2S" id="3sZCO6dloO$" role="3fji26">
+        <ref role="3fji2V" node="3sZCO6dloJG" resolve="c1" />
+      </node>
+    </node>
+    <node concept="3fji2N" id="3sZCO6dloJG" role="3fjiMJ">
+      <property role="TrG5h" value="c1" />
+      <ref role="3fji2P" node="3sZCO6dloyV" resolve="External_Crater" />
+      <ref role="3fji2O" node="5mTkJuu5hEY" resolve="cam" />
+      <node concept="3fji2S" id="3sZCO6dloOb" role="3fji26">
+        <ref role="3fji2V" node="3sZCO6dloM6" resolve="m1" />
+      </node>
+      <node concept="3fji2x" id="3sZCO6dloKX" role="3fji2R">
+        <property role="3fjgTI" value="30" />
+      </node>
+      <node concept="3fji2H" id="3sZCO6dloLn" role="3fji22">
+        <property role="3fjgTI" value="10" />
+      </node>
+    </node>
+    <node concept="3fji2X" id="3sZCO6dloM6" role="3fjiMJ">
+      <property role="TrG5h" value="m1" />
+      <ref role="3fji2Y" node="5OA99AiuKVk" resolve="External_Base" />
+      <ref role="3fji2L" node="3sZCO6dloyV" resolve="External_Crater" />
+      <node concept="3fji2J" id="3sZCO6dloMZ" role="3fji2K">
+        <property role="3fjgTI" value="100" />
+      </node>
+      <node concept="3fji2H" id="3sZCO6dloNp" role="3fji22">
+        <property role="3fjgTI" value="20" />
+      </node>
+    </node>
+  </node>
+  <node concept="3fj1V2" id="3sZCO6dloEb">
+    <property role="TrG5h" value="V1_Exploracion_Basica" />
+    <node concept="3fj1Vj" id="3sZCO6dloEc" role="3fj1V4">
+      <property role="TrG5h" value="Basic_Rover" />
+      <property role="3fj1Vi" value="100" />
+      <property role="3fj1Vk" value="100" />
+      <property role="3fj1Vm" value="0" />
+      <property role="3fj1Vb" value="50" />
+      <ref role="3fj1Vc" node="3sZCO6dloEe" resolve="Base_B" />
+      <node concept="3fji2$" id="3sZCO6dloEo" role="3fjiMH">
+        <property role="TrG5h" value="camera_b" />
+      </node>
+      <node concept="3fji2B" id="3sZCO6dloEr" role="3fjiMH">
+        <property role="TrG5h" value="radio_b" />
+      </node>
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloEe" role="3fj1V7">
+      <property role="TrG5h" value="Base_B" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloEn" role="3fj1V7">
+      <property role="TrG5h" value="Crater_B" />
+    </node>
+    <node concept="3fji2X" id="3sZCO6dloEt" role="3fjiMJ">
+      <property role="TrG5h" value="Move_B" />
+      <ref role="3fji2Y" node="3sZCO6dloEe" resolve="Base_B" />
+      <ref role="3fji2L" node="3sZCO6dloEn" resolve="Crater_B" />
+      <node concept="3fji2J" id="3sZCO6dloFy" role="3fji2K">
+        <property role="3fjgTI" value="20" />
+      </node>
+      <node concept="3fji2H" id="3sZCO6dloG8" role="3fji22">
+        <property role="3fjgTI" value="20" />
+      </node>
+    </node>
+  </node>
+  <node concept="3fj1V2" id="3sZCO6dloS0">
+    <property role="TrG5h" value="I1_Mision" />
+    <node concept="3fji2X" id="3sZCO6dloU_" role="3fjiMJ">
+      <property role="TrG5h" value="Move_B" />
+      <ref role="3fji2Y" node="3sZCO6dloEe" resolve="Base_B" />
+      <ref role="3fji2L" node="3sZCO6dloEn" resolve="Crater_B" />
+      <node concept="3fji2J" id="3sZCO6dloUA" role="3fji2K">
+        <property role="3fjgTI" value="20" />
+      </node>
+      <node concept="3fji2H" id="3sZCO6dloUB" role="3fji22">
+        <property role="3fjgTI" value="20" />
+      </node>
+    </node>
+    <node concept="3fj1Vj" id="3sZCO6dloS1" role="3fj1V4">
+      <property role="TrG5h" value="Inavlid_Rover" />
+      <property role="3fj1Vi" value="100" />
+      <property role="3fj1Vk" value="150" />
+      <property role="3fj1Vm" value="0" />
+      <property role="3fj1Vb" value="500" />
+      <ref role="3fj1Vc" node="3sZCO6dloS3" resolve="Basei" />
+      <node concept="3fji2$" id="3sZCO6dloSz" role="3fjiMH">
+        <property role="TrG5h" value="camera_01" />
+      </node>
+      <node concept="3fji2B" id="3sZCO6dloSA" role="3fjiMH">
+        <property role="TrG5h" value="radio_01" />
+      </node>
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloS3" role="3fj1V7">
+      <property role="TrG5h" value="Basei" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloSc" role="3fj1V7">
+      <property role="TrG5h" value="Crateri" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloSd" role="3fj1V7">
+      <property role="TrG5h" value="Antennai" />
+    </node>
+  </node>
+  <node concept="3fj1V2" id="3sZCO6dloUO">
+    <property role="TrG5h" value="I2_Mision" />
+    <node concept="3fj1Vj" id="3sZCO6dloUP" role="3fj1V4">
+      <property role="TrG5h" value="RoverI2" />
+      <node concept="3fji2z" id="3sZCO6dloUQ" role="3fjiMH" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloUR" role="3fj1V7">
+      <property role="TrG5h" value="Base" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloV0" role="3fj1V7">
+      <property role="TrG5h" value="Crater" />
+    </node>
+    <node concept="3fj1Vh" id="3sZCO6dloV1" role="3fj1V7">
+      <property role="TrG5h" value="Moon" />
     </node>
   </node>
 </model>
